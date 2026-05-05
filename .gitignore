@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+*.spec
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Data & outputs (large/generated files)
+input_pdfs/*.pdf
+output_parsed/
+results/
+samples/
+*.parquet
+*.jsonl
+
+# Ollama / model weights
+_internal/
+ollama/
+*.bin
+*.gguf
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
